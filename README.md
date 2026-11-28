@@ -14,4 +14,4 @@ Entered in the [make.fun bounty "Sum up 28 November's world news in one image"](
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-The program copies the pre-rendered `entry.png` (1024x1024, 224192 bytes) to `$MAKEFUN_OUTPUT_DIR/entry.png`, deterministically: both runs write identical bytes. `poster.html` is the hand-built source of the image; `render.mjs` re-renders it with the local Chrome (puppeteer-core) when run from this directory.
+The program copies the pre-rendered `entry.png` (1024x1024, 224398 bytes) to `$MAKEFUN_OUTPUT_DIR/entry.png`, deterministically: both runs write identical bytes. `poster.html` is the hand-built source of the image; `render.mjs` re-renders it with the local Chrome (puppeteer-core) when run from this directory.
